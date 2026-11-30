@@ -4,7 +4,7 @@
 
 一个给 AI Agent 用的**会话交接技能**（Agent Skill）：把当前会话压成一份 `HANDOFF.md`，经你确认后，在新会话里用一句话接上，继续干活。
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue.svg)](LICENSE)
 
 ---
 
@@ -93,4 +93,4 @@ SKILL.md 里附带了一套"程序化新建会话"的实现，运行在 `doubao`
 
 ## License
 
-MIT
+[PolyForm Noncommercial 1.0.0](LICENSE)。可以自用、修改和再分发，不能用于商业用途。
